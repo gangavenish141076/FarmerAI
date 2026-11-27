@@ -1,0 +1,968 @@
+[
+  {
+    "crop_id": "rice",
+    "crop_name": "Rice",
+    "suitable_soil_types": [
+      "Alluvial Soil",
+      "Clay Soil",
+      "Loamy Soil",
+      "Silty Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Poor",
+      "Moderate"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Rabi"
+    ],
+    "water_requirement": "Very High",
+    "water_sources": [
+      "Canal",
+      "River",
+      "Dam",
+      "Rainwater",
+      "Borewell"
+    ],
+    "temperature_min_c": 20,
+    "temperature_max_c": 37,
+    "humidity_min_percent": 60,
+    "humidity_max_percent": 90,
+    "rainfall_min_mm": 1000,
+    "rainfall_max_mm": 2500,
+    "suitable_states": [],
+    "suitable_districts": [],
+    "sources": [
+      "ICAR-NRRI Cuttack Crop Production Guidelines"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "wheat",
+    "crop_name": "Wheat",
+    "suitable_soil_types": [
+      "Alluvial Soil",
+      "Loamy Soil",
+      "Black Soil / Regur Soil",
+      "Clay Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good",
+      "Moderate"
+    ],
+    "suitable_seasons": [
+      "Rabi"
+    ],
+    "water_requirement": "Medium",
+    "water_sources": [
+      "Canal",
+      "Borewell",
+      "Dam",
+      "River"
+    ],
+    "temperature_min_c": 10,
+    "temperature_max_c": 25,
+    "humidity_min_percent": 40,
+    "humidity_max_percent": 65,
+    "rainfall_min_mm": 300,
+    "rainfall_max_mm": 750,
+    "suitable_states": [
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Punjab",
+      "Haryana",
+      "Rajasthan",
+      "Bihar",
+      "Gujarat"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Cool winter temperatures during vegetative growth and warm dry weather at maturity are essential.",
+    "sources": [
+      "ICAR-IIWBR Karnal Package of Practices"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "groundnut",
+    "crop_name": "Groundnut",
+    "suitable_soil_types": [
+      "Sandy Soil",
+      "Loamy Soil",
+      "Red Soil",
+      "Black Soil / Regur Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Moderately Fertile",
+      "Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Rabi",
+      "Zaid"
+    ],
+    "water_requirement": "Medium",
+    "water_sources": [
+      "Rainwater",
+      "Borewell",
+      "Dam",
+      "Canal"
+    ],
+    "temperature_min_c": 22,
+    "temperature_max_c": 35,
+    "humidity_min_percent": 50,
+    "humidity_max_percent": 75,
+    "rainfall_min_mm": 500,
+    "rainfall_max_mm": 1000,
+    "suitable_states": [
+      "Gujarat",
+      "Rajasthan",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Madhya Pradesh",
+      "Maharashtra"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Well-drained friable soil is needed for easy peg penetration and clean pod harvesting.",
+    "sources": [
+      "ICAR-Directorate of Groundnut Research (DGR), Junagadh"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "cotton",
+    "crop_name": "Cotton",
+    "suitable_soil_types": [
+      "Black Soil / Regur Soil",
+      "Alluvial Soil",
+      "Red Soil",
+      "Loamy Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good",
+      "Moderate"
+    ],
+    "suitable_seasons": [
+      "Kharif"
+    ],
+    "water_requirement": "Medium",
+    "water_sources": [
+      "Rainwater",
+      "Canal",
+      "Borewell",
+      "Dam"
+    ],
+    "temperature_min_c": 21,
+    "temperature_max_c": 37,
+    "humidity_min_percent": 45,
+    "humidity_max_percent": 75,
+    "rainfall_min_mm": 500,
+    "rainfall_max_mm": 1000,
+    "suitable_states": [],
+    "suitable_districts": [],
+    "cultivation_notes": "Deep black soils retain moisture well; frost-free growing period of at least 180 days is required.",
+    "sources": [
+      "ICAR-CICR Nagpur Production Technology"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "pearl_millet",
+    "crop_name": "Pearl Millet / Bajra",
+    "suitable_soil_types": [
+      "Sandy Soil",
+      "Desert Soil",
+      "Loamy Soil",
+      "Red Soil",
+      "Black Soil / Regur Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Less Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Zaid"
+    ],
+    "water_requirement": "Very Low",
+    "water_sources": [
+      "Rainwater",
+      "Borewell",
+      "Dam",
+      "Lake / Pond"
+    ],
+    "temperature_min_c": 25,
+    "temperature_max_c": 40,
+    "humidity_min_percent": 30,
+    "humidity_max_percent": 65,
+    "rainfall_min_mm": 250,
+    "rainfall_max_mm": 600,
+    "suitable_states": [
+      "Rajasthan",
+      "Uttar Pradesh",
+      "Haryana",
+      "Gujarat",
+      "Madhya Pradesh",
+      "Maharashtra"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Performs reliably in arid and semi-arid zones with very low water availability.",
+    "sources": [
+      "ICAR-AICRP on Pearl Millet"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "sorghum",
+    "crop_name": "Sorghum / Jowar",
+    "suitable_soil_types": [
+      "Black Soil / Regur Soil",
+      "Red Soil",
+      "Loamy Soil",
+      "Alluvial Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Less Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good",
+      "Moderate"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Rabi"
+    ],
+    "water_requirement": "Low",
+    "water_sources": [
+      "Rainwater",
+      "Borewell",
+      "Dam",
+      "Canal"
+    ],
+    "temperature_min_c": 20,
+    "temperature_max_c": 36,
+    "humidity_min_percent": 35,
+    "humidity_max_percent": 70,
+    "rainfall_min_mm": 350,
+    "rainfall_max_mm": 750,
+    "irrigation_guidance": "Drought-hardy; supplemental irrigation at primordial initiation and flowering stabilizes yield.",
+    "suitable_states": [
+      "Maharashtra",
+      "Karnataka",
+      "Rajasthan",
+      "Tamil Nadu",
+      "Madhya Pradesh",
+      "Andhra Pradesh",
+      "Telangana"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Suitable for rainfed drylands; avoid waterlogged fields.",
+    "sources": [
+      "ICAR-IIMR Hyderabad Cultivation Guide"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "chickpea",
+    "crop_name": "Chickpea / Bengal Gram",
+    "suitable_soil_types": [
+      "Black Soil / Regur Soil",
+      "Alluvial Soil",
+      "Loamy Soil",
+      "Red Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Moderately Fertile",
+      "Less Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Rabi"
+    ],
+    "water_requirement": "Low",
+    "water_sources": [
+      "Rainwater",
+      "Borewell",
+      "Canal",
+      "Dam"
+    ],
+    "temperature_min_c": 12,
+    "temperature_max_c": 28,
+    "humidity_min_percent": 35,
+    "humidity_max_percent": 60,
+    "rainfall_min_mm": 200,
+    "rainfall_max_mm": 500,
+    "suitable_states": [
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Rajasthan",
+      "Gujarat",
+      "Uttar Pradesh",
+      "Karnataka",
+      "Andhra Pradesh"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Excess irrigation causes excessive vegetative growth and wilt risk.",
+    "sources": [
+      "ICAR-IIPR Kanpur Chickpea Guidelines"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "maize",
+    "crop_name": "Maize",
+    "suitable_soil_types": [
+      "Loamy Soil",
+      "Alluvial Soil",
+      "Red Soil",
+      "Black Soil / Regur Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Rabi",
+      "Zaid"
+    ],
+    "water_requirement": "Medium",
+    "water_sources": [
+      "Rainwater",
+      "Canal",
+      "Borewell",
+      "Dam"
+    ],
+    "temperature_min_c": 18,
+    "temperature_max_c": 34,
+    "humidity_min_percent": 45,
+    "humidity_max_percent": 75,
+    "rainfall_min_mm": 500,
+    "rainfall_max_mm": 900,
+    "suitable_states": [
+      "Karnataka",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Bihar",
+      "Tamil Nadu",
+      "Telangana",
+      "Rajasthan",
+      "Uttar Pradesh"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Ensure proper field drainage during heavy monsoon rains.",
+    "sources": [
+      "ICAR-IIMR Ludhiana Maize Production Technology"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "sugarcane",
+    "crop_name": "Sugarcane",
+    "suitable_soil_types": [
+      "Alluvial Soil",
+      "Loamy Soil",
+      "Black Soil / Regur Soil",
+      "Clay Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good",
+      "Moderate"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Rabi"
+    ],
+    "water_requirement": "Very High",
+    "water_sources": [
+      "Canal",
+      "Dam",
+      "Borewell",
+      "River"
+    ],
+    "temperature_min_c": 20,
+    "temperature_max_c": 38,
+    "humidity_min_percent": 55,
+    "humidity_max_percent": 85,
+    "rainfall_min_mm": 1100,
+    "rainfall_max_mm": 2000,
+    "suitable_states": [
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Karnataka",
+      "Tamil Nadu",
+      "Gujarat",
+      "Bihar",
+      "Punjab",
+      "Haryana"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Only recommended where water supply is assured throughout the season.",
+    "sources": [
+      "ICAR-IISR Lucknow Package of Practices"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "green_gram",
+    "crop_name": "Green Gram (Moong)",
+    "suitable_soil_types": [
+      "Loamy Soil",
+      "Sandy Soil",
+      "Red Soil",
+      "Alluvial Soil",
+      "Black Soil / Regur Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Less Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Zaid",
+      "Rabi"
+    ],
+    "water_requirement": "Low",
+    "water_sources": [
+      "Rainwater",
+      "Borewell",
+      "Canal",
+      "Lake / Pond"
+    ],
+    "temperature_min_c": 22,
+    "temperature_max_c": 38,
+    "humidity_min_percent": 40,
+    "humidity_max_percent": 70,
+    "rainfall_min_mm": 300,
+    "rainfall_max_mm": 650,
+    "suitable_states": [
+      "Rajasthan",
+      "Maharashtra",
+      "Karnataka",
+      "Madhya Pradesh",
+      "Odisha",
+      "Tamil Nadu",
+      "Gujarat",
+      "Uttar Pradesh"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Improves soil health and fits well as a summer Zaid catch crop.",
+    "sources": [
+      "ICAR-IIPR Kanpur Mungbean Production Guide"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "mustard",
+    "crop_name": "Mustard",
+    "suitable_soil_types": [
+      "Alluvial Soil",
+      "Loamy Soil",
+      "Sandy Soil",
+      "Saline Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Moderately Fertile",
+      "Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Rabi"
+    ],
+    "water_requirement": "Low",
+    "water_sources": [
+      "Borewell",
+      "Canal",
+      "Rainwater",
+      "Dam"
+    ],
+    "temperature_min_c": 10,
+    "temperature_max_c": 26,
+    "humidity_min_percent": 35,
+    "humidity_max_percent": 65,
+    "rainfall_min_mm": 250,
+    "rainfall_max_mm": 500,
+    "suitable_states": [
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Haryana",
+      "Uttar Pradesh",
+      "West Bengal",
+      "Gujarat"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Tolerates mild soil salinity better than many other Rabi oilseeds.",
+    "sources": [
+      "ICAR-DRMR Bharatpur Rapeseed-Mustard Guidelines"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "finger_millet",
+    "crop_name": "Finger Millet / Ragi",
+    "suitable_soil_types": [
+      "Red Soil",
+      "Laterite Soil",
+      "Loamy Soil",
+      "Sandy Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Less Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good",
+      "Moderate"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Rabi"
+    ],
+    "water_requirement": "Low",
+    "water_sources": [
+      "Rainwater",
+      "Borewell",
+      "Lake / Pond"
+    ],
+    "temperature_min_c": 18,
+    "temperature_max_c": 34,
+    "humidity_min_percent": 45,
+    "humidity_max_percent": 80,
+    "rainfall_min_mm": 400,
+    "rainfall_max_mm": 900,
+    "suitable_states": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Uttarakhand",
+      "Maharashtra",
+      "Andhra Pradesh",
+      "Odisha"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Well adapted to red and lateritic upland soils.",
+    "sources": [
+      "ICAR-AICRP on Small Millets"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "soybean",
+    "crop_name": "Soybean",
+    "suitable_soil_types": [
+      "Black Soil / Regur Soil",
+      "Loamy Soil",
+      "Alluvial Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Kharif"
+    ],
+    "water_requirement": "Medium",
+    "water_sources": [
+      "Rainwater",
+      "Dam",
+      "Borewell",
+      "Canal"
+    ],
+    "temperature_min_c": 20,
+    "temperature_max_c": 34,
+    "humidity_min_percent": 55,
+    "humidity_max_percent": 80,
+    "rainfall_min_mm": 500,
+    "rainfall_max_mm": 900,
+    "irrigation_guidance": "Primarily rainfed Kharif crop; avoid water stagnation by using ridge-and-furrow sowing.",
+    "suitable_states": [
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Rajasthan",
+      "Karnataka",
+      "Gujarat"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Poor drainage severely reduces root nodulation and germination.",
+    "sources": [
+      "ICAR-IISR Indore Soybean Cultivation Manual"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "pigeon_pea",
+    "crop_name": "Pigeon Pea / Red Gram (Tur)",
+    "suitable_soil_types": [
+      "Black Soil / Regur Soil",
+      "Red Soil",
+      "Loamy Soil",
+      "Alluvial Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Less Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Kharif"
+    ],
+    "water_requirement": "Low",
+    "water_sources": [
+      "Rainwater",
+      "Borewell",
+      "Dam"
+    ],
+    "temperature_min_c": 20,
+    "temperature_max_c": 36,
+    "humidity_min_percent": 40,
+    "humidity_max_percent": 75,
+    "rainfall_min_mm": 400,
+    "rainfall_max_mm": 850,
+    "irrigation_guidance": "Deep root system tolerates dry spells; one irrigation at branching and pod filling boosts yield.",
+    "suitable_states": [
+      "Maharashtra",
+      "Karnataka",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Gujarat",
+      "Telangana"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Highly sensitive to frost and standing water.",
+    "sources": [
+      "ICAR-IIPR Kanpur Pigeonpea Guidelines"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "onion",
+    "crop_name": "Onion",
+    "suitable_soil_types": [
+      "Loamy Soil",
+      "Alluvial Soil",
+      "Black Soil / Regur Soil",
+      "Red Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Rabi",
+      "Kharif"
+    ],
+    "water_requirement": "Medium",
+    "water_sources": [
+      "Borewell",
+      "Canal",
+      "Dam",
+      "Lake / Pond"
+    ],
+    "temperature_min_c": 13,
+    "temperature_max_c": 30,
+    "humidity_min_percent": 45,
+    "humidity_max_percent": 70,
+    "rainfall_min_mm": 350,
+    "rainfall_max_mm": 750,
+    "suitable_states": [
+      "Maharashtra",
+      "Madhya Pradesh",
+      "Karnataka",
+      "Gujarat",
+      "Rajasthan",
+      "Bihar"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Heavy clay soils can deform bulbs; loose, well-drained loam is ideal.",
+    "sources": [
+      "ICAR-DOGR Pune Onion Production Guide"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "tomato",
+    "crop_name": "Tomato",
+    "suitable_soil_types": [
+      "Loamy Soil",
+      "Red Soil",
+      "Alluvial Soil",
+      "Black Soil / Regur Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Rabi",
+      "Zaid"
+    ],
+    "water_requirement": "Medium",
+    "water_sources": [
+      "Borewell",
+      "Canal",
+      "Dam",
+      "Lake / Pond"
+    ],
+    "temperature_min_c": 18,
+    "temperature_max_c": 30,
+    "humidity_min_percent": 50,
+    "humidity_max_percent": 75,
+    "rainfall_min_mm": 400,
+    "rainfall_max_mm": 800,
+    "suitable_states": [
+      "Andhra Pradesh",
+      "Madhya Pradesh",
+      "Karnataka",
+      "Gujarat",
+      "Odisha",
+      "West Bengal",
+      "Maharashtra"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Extreme heat above 35°C or frost reduces fruit set significantly.",
+    "sources": [
+      "ICAR-IIVR Varanasi Tomato Cultivation Guide"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "potato",
+    "crop_name": "Potato",
+    "suitable_soil_types": [
+      "Loamy Soil",
+      "Sandy Soil",
+      "Alluvial Soil",
+      "Silty Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Rabi"
+    ],
+    "water_requirement": "High",
+    "water_sources": [
+      "Borewell",
+      "Canal",
+      "Dam",
+      "River"
+    ],
+    "temperature_min_c": 12,
+    "temperature_max_c": 24,
+    "humidity_min_percent": 55,
+    "humidity_max_percent": 80,
+    "rainfall_min_mm": 300,
+    "rainfall_max_mm": 600,
+    "suitable_states": [
+      "Uttar Pradesh",
+      "West Bengal",
+      "Bihar",
+      "Gujarat",
+      "Madhya Pradesh",
+      "Punjab",
+      "Haryana"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Loose, well-aerated soils allow uniform tuber development; avoid waterlogging.",
+    "sources": [
+      "ICAR-CPRI Shimla Potato Package of Practices"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "sunflower",
+    "crop_name": "Sunflower",
+    "suitable_soil_types": [
+      "Black Soil / Regur Soil",
+      "Loamy Soil",
+      "Alluvial Soil",
+      "Red Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Moderately Fertile",
+      "Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Rabi",
+      "Zaid"
+    ],
+    "water_requirement": "Medium",
+    "water_sources": [
+      "Borewell",
+      "Canal",
+      "Dam",
+      "Rainwater"
+    ],
+    "temperature_min_c": 18,
+    "temperature_max_c": 34,
+    "humidity_min_percent": 40,
+    "humidity_max_percent": 70,
+    "rainfall_min_mm": 350,
+    "rainfall_max_mm": 750,
+    "suitable_states": [
+      "Karnataka",
+      "Andhra Pradesh",
+      "Maharashtra",
+      "Odisha",
+      "Haryana",
+      "Punjab",
+      "Bihar"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Photo-insensitive crop adaptable across seasons with good drainage.",
+    "sources": [
+      "ICAR-IIOR Hyderabad Sunflower Production Technology"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "sesame",
+    "crop_name": "Sesame (Til)",
+    "suitable_soil_types": [
+      "Sandy Soil",
+      "Loamy Soil",
+      "Red Soil",
+      "Alluvial Soil",
+      "Black Soil / Regur Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Less Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Zaid",
+      "Rabi"
+    ],
+    "water_requirement": "Low",
+    "water_sources": [
+      "Rainwater",
+      "Borewell",
+      "Lake / Pond"
+    ],
+    "temperature_min_c": 24,
+    "temperature_max_c": 38,
+    "humidity_min_percent": 35,
+    "humidity_max_percent": 70,
+    "rainfall_min_mm": 300,
+    "rainfall_max_mm": 650,
+    "suitable_states": [
+      "West Bengal",
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Uttar Pradesh",
+      "Gujarat",
+      "Tamil Nadu",
+      "Andhra Pradesh"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Well-suited for light-textured soils and low-rainfall dryland belts.",
+    "sources": [
+      "ICAR-AICRP on Sesame & Niger, Jabalpur"
+    ],
+    "last_verified": "2026-01-15"
+  },
+  {
+    "crop_id": "chilli",
+    "crop_name": "Chilli",
+    "suitable_soil_types": [
+      "Black Soil / Regur Soil",
+      "Loamy Soil",
+      "Red Soil",
+      "Alluvial Soil"
+    ],
+    "soil_fertility_requirements": [
+      "Fertile",
+      "Moderately Fertile"
+    ],
+    "soil_drainage_requirements": [
+      "Good"
+    ],
+    "suitable_seasons": [
+      "Kharif",
+      "Rabi"
+    ],
+    "water_requirement": "Medium",
+    "water_sources": [
+      "Borewell",
+      "Canal",
+      "Dam",
+      "Lake / Pond"
+    ],
+    "temperature_min_c": 20,
+    "temperature_max_c": 35,
+    "humidity_min_percent": 45,
+    "humidity_max_percent": 75,
+    "rainfall_min_mm": 500,
+    "rainfall_max_mm": 1000,
+    "suitable_states": [
+      "Andhra Pradesh",
+      "Telangana",
+      "Madhya Pradesh",
+      "Karnataka",
+      "Gujarat",
+      "Maharashtra",
+      "Odisha"
+    ],
+    "suitable_districts": [],
+    "cultivation_notes": "Requires warm humid climate during growth and dry weather during fruit ripening.",
+    "sources": [
+      "ICAR-IISR / Spice Board India Chilli Guidelines"
+    ],
+    "last_verified": "2026-01-15"
+  }
+]
